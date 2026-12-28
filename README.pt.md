@@ -8,9 +8,11 @@ Slots de descolagem (CTOT) para Faro.
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`LPFR-Slots-Setup.exe`](download/LPFR-Slots-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
-2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **LPFR-Slots.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+1. Descarrega [`LPFR-Slots-Quick.exe`](download/LPFR-Slots-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRSLOTS` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [Instalar](#instalar).
 
 ## Introdução
 
@@ -36,16 +38,26 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`LPFR-Slots-Setup.exe`](download/LPFR-Slots-Setup.exe?raw=true) | Instalador. É a maneira mais fácil. |
+| [`LPFR-Slots-Quick.exe`](download/LPFR-Slots-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`LPFR-Slots-Setup.exe`](download/LPFR-Slots-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
 | [`LPFR-Slots.zip`](download/LPFR-Slots.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
 | [`LPFR-Slots.dll`](download/LPFR-Slots.dll?raw=true) | Só o plugin. |
 
-### Com o instalador
+### Rápido
 
 1. Fecha o EuroScope.
-2. Abre **LPFR-Slots-Setup.exe**. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
+2. Dá dois cliques em **LPFR-Slots-Quick.exe** e aceita o pedido de permissão do Windows. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
+3. Quando disser **Feito**, abre o EuroScope: o **LPFR Slots** já está ligado em todos os perfis do pacote da tua vACC.
+
+> [!TIP]
+> Para tirar, abre outra vez o **LPFR-Slots-Quick.exe** e responde **Sim**. Se a vACC mandar um pacote novo e a ferramenta deixar de aparecer, abre-o também: volta a ligá-la.
+
+### Normal, com o instalador
+
+1. Fecha o EuroScope.
+2. Abre **LPFR-Slots-Setup.exe**.
 3. Escolhe a pasta **Plugins** do pacote da tua vACC, dentro da pasta do EuroScope (por exemplo, `EuroScope\LPPC\Plugins`).
-4. Carrega em **Install** e espera pelo fim.
+4. Carrega em **Install** e espera pelo fim. Depois liga o plugin no EuroScope, como está mais abaixo.
 
 ### À mão
 
@@ -53,6 +65,8 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 2. Copia **LPFR-Slots.dll** para a pasta **Plugins** do pacote da tua vACC. Não mudes o nome do ficheiro: é o nome que diz ao plugin que parte tem de ligar.
 
 ### Ligar o plugin no EuroScope
+
+Só no modo normal e à mão. O rápido já faz isto.
 
 1. Abre o EuroScope e carrega em **OTHER SET** e depois em **Plug-ins...**
 2. Carrega em **Load** e escolhe **LPFR-Slots.dll**.
@@ -64,9 +78,9 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 ### Atualizar e tirar
 
-**Atualizar:** fecha o EuroScope e instala por cima, ou troca o **LPFR-Slots.dll** pelo novo. As posições das janelas ficam guardadas.
+**Atualizar:** abre o **LPFR-Slots-Quick.exe** da versão nova, ou fecha o EuroScope e instala por cima. As posições das janelas ficam guardadas.
 
-**Tirar:** em **OTHER SET** > **Plug-ins...**, escolhe **LPFR Slots**, carrega em **Unload** e apaga o ficheiro. O EuroScope volta a ficar como estava: nenhum ficheiro dele é mudado.
+**Tirar:** abre o **LPFR-Slots-Quick.exe** outra vez e responde **Sim**. À mão: em **OTHER SET** > **Plug-ins...**, escolhe **LPFR Slots**, carrega em **Unload** e apaga o ficheiro. O EuroScope volta a ficar como estava.
 
 ## A janela
 
@@ -143,6 +157,8 @@ Para compilar: Python 3 com `pip install ziglang`, o ficheiro `EuroScopePlugIn.h
 ```
 bash src/build.sh LPFR-Slots
 ```
+
+Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
 
 ## Licença
 

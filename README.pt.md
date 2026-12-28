@@ -2,13 +2,15 @@
 
 Slots de descolagem (CTOT) para Faro.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/LPFR-Slots-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/LPFR-Slots/releases/latest) · [Manual em PDF](manual/LPFR-Slots-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Slots/total?label=downloads)
 
 ![LPFR Slots](images/lpfr-slots.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`LPFR-Slots-Quick.exe`](download/LPFR-Slots-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`LPFR-Slots-Quick.exe`](https://github.com/pmlgdfp/LPFR-Slots/releases/latest/download/LPFR-Slots-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRSLOTS` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -34,14 +36,14 @@ O **LPFR Slots** calcula a hora de descolagem (CTOT) das partidas de Faro quando
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/LPFR-Slots/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`LPFR-Slots-Quick.exe`](download/LPFR-Slots-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`LPFR-Slots-Setup.exe`](download/LPFR-Slots-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`LPFR-Slots.zip`](download/LPFR-Slots.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`LPFR-Slots.dll`](download/LPFR-Slots.dll?raw=true) | Só o plugin. |
+| [`LPFR-Slots-Quick.exe`](https://github.com/pmlgdfp/LPFR-Slots/releases/latest/download/LPFR-Slots-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`LPFR-Slots-Setup.exe`](https://github.com/pmlgdfp/LPFR-Slots/releases/latest/download/LPFR-Slots-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`LPFR-Slots.zip`](https://github.com/pmlgdfp/LPFR-Slots/releases/latest/download/LPFR-Slots.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`LPFR-Slots.dll`](https://github.com/pmlgdfp/LPFR-Slots/releases/latest/download/LPFR-Slots.dll) | Só o plugin. |
 
 ### Rápido
 

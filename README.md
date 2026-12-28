@@ -125,6 +125,7 @@ Only for the normal way and by hand. The quick way already does this.
 
 1. Click **TWY B** to change from automatic to open or closed.
 2. For other numbers, type for example `.LFRCAP 24 16`.
+3. The other controllers of Faro with the plug-in get the same numbers. `.LFRSYNC` switches the sharing off.
 
 > [!NOTE]
 > With the project **Departure-List** also loaded, the CTOT appears in the **CTOT** column of the departure list. Slots caused by other airports come from the network, not from here.

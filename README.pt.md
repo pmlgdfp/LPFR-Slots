@@ -125,6 +125,7 @@ Só no modo normal e à mão. O rápido já faz isto.
 
 1. Clica em **TWY B** para passar de automático a aberta ou fechada.
 2. Para outros números, escreve por exemplo `.LFRCAP 24 16`.
+3. Os outros controladores de Faro com o plugin ficam com os mesmos números. `.LFRSYNC` desliga a partilha.
 
 > [!NOTE]
 > Com o projeto **Departure-List** também ligado, o CTOT aparece na coluna **CTOT** da lista de partidas. Slots por causa de outros aeroportos vêm da rede e não daqui.
